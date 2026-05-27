@@ -1,0 +1,5 @@
+.env
+users_db.json
+__pycache__/
+*.log
+*.html
